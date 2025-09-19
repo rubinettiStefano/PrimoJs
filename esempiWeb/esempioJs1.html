@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+
+    <script>
+
+        function stampa()
+        {
+            alert("STO stampando");
+        }
+
+        function struttureDati()
+        {
+            //in JS gli array sono di dimensione dinamica
+            let numeri = [];//[] -> array vuoto
+            //console.log -> println
+            console.log(numeri);
+            numeri[0] = 10;
+            numeri[1] = 3;
+            numeri[55] = 17;
+            console.log(numeri);
+
+            //push = add delle liste
+            numeri.push(34);
+            console.log(numeri);
+
+        }
+
+        function struttureDati2()
+        {
+            let boh = [];//[] -> array vuoto
+            boh.push(17);
+            boh.push("paperino");
+            boh.push(18.5);
+            console.log(boh)
+        }
+
+        function iterazioneESelezione()
+        {
+            let a = 5;
+            let b = 10;
+
+            //IF come java
+            if(a<10 && b>7)
+            {
+
+            }
+            else
+            {
+
+            }
+
+            //cicli for sono uguali
+            for(let i=0;i<5;i++)
+            {
+
+            }
+
+            //for each uguali ma si chiamano for of
+            let numeri = [];//[] -> array vuoto
+            numeri[0] = 10;
+            numeri[1] = 3;
+            numeri[2] = 17;
+            //for(int n : numeri)
+            for(let n of numeri)
+            {
+                console.log(n);
+            }
+
+        }
+
+
+    </script>
+
+</head>
+<body>
+</body>
+</html>
