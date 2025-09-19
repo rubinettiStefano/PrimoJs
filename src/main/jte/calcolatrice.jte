@@ -59,7 +59,7 @@
         input[type=submit]:hover {
             background-color: #e6b800;
         }
-        .result {
+        #stampaRisultato {
             margin-top: 20px;
             font-size: 1.3rem;
             font-weight: bold;
@@ -79,7 +79,23 @@
             let risultato = primo+secondo;
 
             //far comparire la finestrella in sovraimpressione nella pagina
-            alert("Il risultato è "+risultato);//la stampa
+            // alert("Il risultato è "+risultato);//la stampa
+
+            //DOM, la pagina web vista come oggetto
+            //prendo solo elemento della pagina web con id stampaRisultato
+            // let testoInterno =document.getElementById("stampaRisultato").innerText;
+            // alert(testoInterno);
+            document.getElementById("stampaRisultato").innerText = "CIAO";
+        }
+
+        function faiSommaVera()
+        {
+            let primo   = document.getElementById("uno").value;
+            let secondo = document.getElementById("due").value;
+
+            let risultato = parseInt(primo)+parseInt(secondo);
+
+            document.getElementById("stampaRisultato").innerText = "Il risultato è "+risultato;
         }
 
 
@@ -90,9 +106,13 @@
     <button onclick="faiSomma()">SOMMA DI PROVA</button>
     <h1>Calcolatrice Somma</h1>
     <div class="operazione">
-        <input name="a" type="number" placeholder="Inserisci numero A" required>
-        <input name="b" type="number" placeholder="Inserisci numero B" required>
-        <input type="submit" value="Somma">
+        <input id="uno" name="a" type="number" placeholder="Inserisci numero A" >
+        <input id="due" name="b" type="number" placeholder="Inserisci numero B" >
+        <button onclick="faiSommaVera()">SOMMA DI PROVA</button>
+    </div>
+
+    <div id="stampaRisultato">
+        TESTO PLACEHOLDER
     </div>
 </main>
 </body>
